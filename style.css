@@ -1,0 +1,14 @@
+nav ul{
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+}
+nav{
+    background-color: antiquewhite;
+    padding: 10px 10px;
+}
